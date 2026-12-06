@@ -1,7 +1,7 @@
 {
   "username": "Sxashank",
-  "fetched_at": "2026-12-05T15:40:48.021431Z",
-  "total_contributions": 161,
+  "fetched_at": "2026-12-06T15:42:45.074826Z",
+  "total_contributions": 162,
   "best_day": {
     "date": "2026-07-24",
     "count": 8
@@ -9,7 +9,6 @@
   "current_streak": 4,
   "longest_streak": 84,
   "monthly_totals": {
-    "2025-11": 0,
     "2025-12": 0,
     "2026-01": 4,
     "2026-02": 1,
@@ -22,44 +21,9 @@
     "2026-09": 30,
     "2026-10": 32,
     "2026-11": 32,
-    "2026-12": 6
+    "2026-12": 7
   },
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1877,8 +1841,13 @@
     },
     {
       "date": "2026-12-05",
-      "count": 3,
+      "count": 4,
       "level": 2
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
     }
   ]
 }
