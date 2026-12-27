@@ -1,37 +1,12 @@
-<div align="center">
+<img src="./banner.svg" width="100%" alt="Shashank, standing in front of snowy mountains">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sxashank/Sxashank/main/dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sxashank/Sxashank/main/light.svg">
-  <img alt="Profile Banner" src="https://raw.githubusercontent.com/Sxashank/Sxashank/main/light.svg">
-</picture>
+Hi, I'm Shashank, a backend intern and third-year IT student at IIIT Allahabad. I build AI tools that run on your device and show their sources.
 
-<br><br>
+| Project | What it does |
+|---|---|
+| [Meenmora](https://github.com/Sxashank/meenmora) | Finds promises, people and dates in your notes. [Try it](https://meenmora.vercel.app) |
+| [AI Meeting Assistant](https://github.com/Sxashank/ai-meeting-assistantt) | Turns a meeting into a transcript, decisions and to-dos. [Try it](https://ai-meeting-assistant-swart.vercel.app) |
+| [Network IDS](https://github.com/Sxashank/CN-PROJECT) | Watches live traffic and flags likely attacks. Group project. |
+| [SecureVault](https://github.com/Sxashank/SECURE-VAULT) | Shares documents by role, and keeps versions and an audit log. |
 
-<img width="100%" src="https://streak-stats.demolab.com/?user=Sxashank&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" alt="streak" />
-<br/>
-
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sxashank/Sxashank/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sxashank/Sxashank/output/github-snake.svg" />
-  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Sxashank/Sxashank/output/github-snake.svg" />
-</picture>
-
-<br><br>
-
-<a href="https://www.linkedin.com/in/sai-shashank-1485b1322/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-&nbsp;&nbsp;
-<a href="https://www.instagram.com/sxa_shank/">
-  <img src="https://img.shields.io/badge/Instagram-0A101F?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=0A101F" alt="Instagram" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto:saishashankyandra@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
-</a>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/sai-shashank-1485b1322/) · [Instagram](https://www.instagram.com/sxa_shank/)
